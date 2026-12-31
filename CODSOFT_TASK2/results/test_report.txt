@@ -1,0 +1,12 @@
+Model: Random Forest
+Threshold: 0.599
+Test PR-AUC: 0.8803
+
+              precision    recall  f1-score   support
+
+  legitimate     0.9992    0.9996    0.9994    553574
+       fraud     0.8762    0.7981    0.8353      2145
+
+    accuracy                         0.9988    555719
+   macro avg     0.9377    0.8988    0.9174    555719
+weighted avg     0.9987    0.9988    0.9988    555719
